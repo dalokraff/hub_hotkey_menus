@@ -24,6 +24,7 @@
 	Description: Open various menus from the hub world with hotkeys
 --]]
 
+-- Evildeathpro created the Expedition section. Commented Inbox out as it no longer exists?
 local mod = get_mod("hub_hotkey_menus")
 
 -- ##########################################################
@@ -92,9 +93,9 @@ mod.activate_credits_vendor_background_view = function(self)
   activate_hub_view("credits_vendor_background_view")
 end
 
-mod.activate_inbox_view = function(self)
-  activate_hub_view("inbox_view")
-end
+-- mod.activate_inbox_view = function(self)
+--   activate_hub_view("inbox_view")
+-- end
 
 mod.activate_mission_board_view = function(self)
   activate_hub_view("mission_board_view")
@@ -122,6 +123,10 @@ end
 
 mod.activate_havoc_background_view = function(self)
 	activate_hub_view("havoc_background_view")
+end
+
+mod.activate_expedition_view = function(self)
+	activate_hub_view("expedition_view")
 end
 
 -- mod.activate_main_menu_view = function(self)

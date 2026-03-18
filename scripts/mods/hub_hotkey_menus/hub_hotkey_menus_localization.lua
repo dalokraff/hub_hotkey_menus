@@ -69,16 +69,16 @@ return {
     ru = "Открывает меню покупки Снаряжения.",
   },
   -- inbox_view
-  open_inbox_view_key = {
-    en = "Inbox",
-    ["zh-cn"] = "信件",
-    ru = "Послания",
-  },
-  open_inbox_view_key_description = {
-    en = "Opens the Inbox view.",
-    ["zh-cn"] = "打开信件界面。",
-    ru = "Открывает меню Выкупить любой лишний предмет.",
-  },
+  -- open_inbox_view_key = {
+  --   en = "Inbox",
+  --   ["zh-cn"] = "信件",
+  --   ru = "Послания",
+  -- },
+  -- open_inbox_view_key_description = {
+  --   en = "Opens the Inbox view.",
+  --   ["zh-cn"] = "打开信件界面。",
+  --   ru = "Открывает меню Выкупить любой лишний предмет.",
+  -- },
   -- mission_board_view
   open_mission_board_view_key = {
     en = "Mission Board",
@@ -153,5 +153,16 @@ return {
     en = "Opens the Havoc Menu.",
     ["zh-cn"] = "Opens the Havoc Menu.",
     ru = "Opens the Havoc Menu.",
+  },
+  -- expedition
+  open_expedition_view = {
+    en = "Expedition Mode",
+    ["zh-cn"] = "Expedition Mode",
+    ru = "Expedition Mode",
+  },
+  open_expedition_view_description = {
+    en = "Opens the Expedition Menu.",
+    ["zh-cn"] = "Opens the Expedition Menu.",
+    ru = "Opens the Expedition Menu.",
   },
 }
